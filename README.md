@@ -1,17 +1,19 @@
 - 👋 hey!
     - I'm interested in free/open culture, music/art/communication, software, [data portability](https://en.wikipedia.org/wiki/Data_portability), &c
     - Ednburruh, Scoh'land
-- 🌱 learning to DJ with [Mixxx](https://mixxx.org) ([repo](https://github.com/mixxxdj/mixxx)) (
-- ⚙️ coding up a set of scripts for how my MIDI controllers can interact with Mixxx
-    - [Novation Launchpad Pro MK3](https://github.com/mxmilkiib/mixxx-launchpad-pro-mk3-milkii)
-    - [Reloop Beatmix 2/4](https://github.com/mxmilkiib/mixxx-reloop-beatmix-2-4-milkii)
-    - [Akai MPD218](https://github.com/mxmilkiib/mixxx-akai-mpd218-milkii)
-    - [Korg nanoKONTROL 2](https://github.com/mxmilkiib/mixxx-korg-nanokontrol-2-milkii)
-- 🖼️ and working on a [deere-redo theme](https://github.com/mxmilkiib/deere-redo) for Mixxx
-    - a 24-hotcue Deere UI revision/hack
-- 👣 working towards an "inverted DAW", combining DJing, live performance, studio production quality, w/ A/V
-    - have we reached the year of the Libre Audio Workstation? 90% there, nother 90% to go
-    - [Free Libre Open Source Software](https://wiki.snowdrift.coop/about/free-libre-open) based
+- 🌱 learning to DJ with [Mixxx](https://mixxx.org) ([repo](https://github.com/mixxxdj/mixxx))
+    - ⚙️ coding up a set of scripts for how my MIDI controllers can interact with Mixxx
+        - [Novation Launchpad Pro MK3](https://github.com/mxmilkiib/mixxx-launchpad-pro-mk3-milkii)
+        - [Reloop Beatmix 2/4](https://github.com/mxmilkiib/mixxx-reloop-beatmix-2-4-milkii)
+        - [Akai MPD218](https://github.com/mxmilkiib/mixxx-akai-mpd218-milkii)
+        - [Korg nanoKONTROL 2](https://github.com/mxmilkiib/mixxx-korg-nanokontrol-2-milkii)
+    - 🖼️ working on a [deere-redo theme](https://github.com/mxmilkiib/deere-redo) for Mixxx
+        - a 24-hotcue Deere UI revision/hack
+    - working on bugs n FRs using [AI](https://gist.github.com/mxmilkiib/5fb35c401736efed47ad7d78268c80b6) and git worktrees
+- 👣 long term work towards an "inverted DAW"
+    - eventually combining DJing, live performance/studio production quality, and AV
+    - have we reached the year of the Libre Audio Workstation? 90% there, 'nother 90% to go
+    - [Free Libre Open Source Software](https://wiki.snowdrift.coop/about/free-libre-open) ethos-based #digitalcommunalism
     - modular, [DAW-less](https://medium.com/@DamionAndy/my-journey-into-dawless-music-production-gear-workflow-why-it-matters-9e549defac8a) (depending on need)
     - [Seq66](https://github.com/ahlstromcj/seq66) - looping MIDI pattern/clip sequencer w/ grid interface
     - [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - audio/MIDI graph routing, modular/semi-modular synthesis
@@ -31,13 +33,13 @@
     - other Web 3.0 comms rerevolution
 - ☁️ dreaming about lefty/radical organisational praxis
     - [Post-scarcity Anarchism](https://theanarchistlibrary.org/library/murray-bookchin-post-scarcity-anarchism-book), [Murray Bookchin](https://nybooks.com/online/2018/06/15/how-my-fathers-ideas-helped-the-kurds-create-a-new-democracy)
+    - Christopher Alexander for pro-social built environment
     - Consensus w/ good [facilitation](https://www.seedsforchange.org.uk/facilitation), [Seeds for Change](https://www.seedsforchange.org.uk)
     - Radical transparency
 - 😄 like, philosophy
-    - pronouns: they/them (am an emby)
-    - I'm not into other people making up a gender for me
-    - I choose my own conditioning, metaphor, behaviour, body, magick, shit, or at least try to notice it
+    - pronouns: they/them (enby) no gender for me ty
+    - trying to choose my own conditioning, metaphor, behaviour, body, magick, shit, or at least try to notice it
     - nvc, radical honesty (heart on sleeve), early Buddhist texts, non-dualism, stoicism, ethical hedonism, post-Cartesian, humanism, eco-phenomenology, process, relational, 4/5E, post-post-lol-structuralism, a vauge form of [Bayesianism reasoning](https://www.lesswrong.com/posts/XCwPQzoe9hmQikMiY/bayesianism-for-humans), things n stuff that record and transmit ways for humans to understand and be happy, together or apart
 - 📫 how to reach me: idk
-- ⚡ possibly get Signal app? Progress/transform/process some way?
-- ✊ "google Murray Bookchin"
+- ⚡ possibly get Signal app? progress/transform/process some way?
+- ✊ "seek Murray Bookchin", support Rojava, defend socialism, check out the divine abodes
