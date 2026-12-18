@@ -34,8 +34,8 @@
     - [Fediverse](https://fediverse.party/)
     - [Matrix](https://matrix.org)
     - [BlueSky](https://atproto.com/)
-    - [SOLID]([https://atproto.com](https://solidproject.org/))
-    - other Web 3.0 comms rerevolution
+    - [SOLID](https://solidproject.org/)
+    - the semantic web version of "Web 3.0"
 - ☁️ dreaming about lefty/radical organisational praxis
     - [Post-scarcity Anarchism](https://theanarchistlibrary.org/library/murray-bookchin-post-scarcity-anarchism-book), [Murray Bookchin](https://nybooks.com/online/2018/06/15/how-my-fathers-ideas-helped-the-kurds-create-a-new-democracy)
     - [Consensus](https://www.seedsforchange.org.uk/guides#ez750b-accordion-label) w/ good [facilitation](https://www.seedsforchange.org.uk/facilitation), [Seeds for Change](https://www.seedsforchange.org.uk)
