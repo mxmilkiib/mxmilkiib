@@ -2,7 +2,7 @@
     - I'm interested in [free/libre/open](https://wiki.snowdrift.coop/about/free-libre-open) culture, communication/organisation (what truly is the difference), music/art, [data portability](https://en.wikipedia.org/wiki/Data_portability), &c
     - Ednburruh, Scoh'land
 - ✊ aiming to divest my life of proprietary and corporate systems and other organisations with unethical practices
-    - boycotting Discord, Microsoft, Nestle, Coca Cola, the United States of America
+    - boycotting Discord, Microsoft, Nestle, Coca Cola, Harry Potter, and avoiding travel to the United States of America
 - 🌱 slowly learning to DJ with [Mixxx](https://mixxx.org) ([repo](https://github.com/mixxxdj/mixxx))
     - ⚙️ coding up a set of scripts for how my MIDI controllers can interact with Mixxx
         - [Novation Launchpad Pro MK3](https://github.com/mxmilkiib/mixxx-launchpad-pro-mk3-milkii)
