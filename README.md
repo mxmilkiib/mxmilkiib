@@ -5,47 +5,49 @@
     - boycotting Discord, Microsoft, Nestle, Coca Cola, Harry Potter, and avoiding travel to the United States of America
 - 🌱 slowly learning to DJ with [Mixxx](https://mixxx.org) ([repo](https://github.com/mixxxdj/mixxx))
     - ⚙️ coding up a set of scripts for how my MIDI controllers can interact with Mixxx
-        - [Novation Launchpad Pro MK3](https://github.com/mxmilkiib/mixxx-launchpad-pro-mk3-milkii)
-        - [Reloop Beatmix 2/4](https://github.com/mxmilkiib/mixxx-reloop-beatmix-2-4-milkii)
-        - [Akai MPD218](https://github.com/mxmilkiib/mixxx-akai-mpd218-milkii)
-        - [Korg nanoKONTROL 2](https://github.com/mxmilkiib/mixxx-korg-nanokontrol-2-milkii)
-    - 🖼️ working on a Deere theme alternative, [deere-redo](https://github.com/mxmilkiib/deere-redo) for Mixxx
-        - a 36-hotcue Deere skin UI revision
+        - [Novation Launchpad Pro MK3](https://github.com/mxmilkiib/mixxx-launchpad-pro-mk3-milkii), [Reloop Beatmix 2/4](https://github.com/mxmilkiib/mixxx-reloop-beatmix-2-4-milkii) / [Akai MPD218](https://github.com/mxmilkiib/mixxx-akai-mpd218-milkii) / [Korg nanoKONTROL 2](https://github.com/mxmilkiib/mixxx-korg-nanokontrol-2-milkii)
+    - 🖼️ working on a Deere theme alternative, '[Deere Redo](https://github.com/mxmilkiib/deere-redo)', for Mixxx
+        - skin fork of upstream Deere, with a compactified, 36-hotcue revision of the UI
         - much more
     - working on bugs n new features using [AI](https://gist.github.com/mxmilkiib/5fb35c401736efed47ad7d78268c80b6) and git worktrees
     - trying not to distract myself from DJing by the code alteration aspect
-    - eventually combining DJing, live performance/studio production quality, and AV
+    - eventually combining DJing, live performance/studio production quality, and A/V in general
 - 👣 long term work towards an "inverted DAW"
-    - have we reached the year of the Libre Audio Workstation? (90% there, 'nother 90% to go..)
+    - the year of the Libre Audio Workstation (90% there, 'nother 90% to go)
     - [Free Libre Open Source Software](https://wiki.snowdrift.coop/about/free-libre-open) ethos-based #digitalcommunalism
     - modular, [DAW-less](https://medium.com/@DamionAndy/my-journey-into-dawless-music-production-gear-workflow-why-it-matters-9e549defac8a) (depending on need)
     - [Seq66](https://github.com/ahlstromcj/seq66) - looping MIDI pattern/clip sequencer w/ grid interface
     - [JACK/LV2 CV](https://linuxmusicians.com/viewtopic.php?f=1&t=20701) - audio/MIDI graph routing, modular/semi-modular synthesis
     - [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire/-/wikis/home) - the underlying sound system (which emulates JACK)
-    - [NSM](https://new-session-manager.jackaudio.org) - New (nee Non) Session Manager, particepating client state saving for session restore
+    - [NSM](https://new-session-manager.jackaudio.org) - New (nee Non) Session Manager, participating client state saving for session restore
     - [Ableton Link](https://ableton.github.io/link) - sync networked clients, next gen [timebase/transport](https://jackaudio.org/api/transport-design.html)
-    - OSC, [OCSQuery](https://github.com/Vidvox/OSCQueryProposal), DMX
+    - OSC, [OCSQuery](https://github.com/Vidvox/OSCQueryProposal)[*]([url](https://github.com/mixxxdj/mixxx/pull/14229)), DMX
 - 🎵 other things and stuff relating to Linux and libre audio
     - 👩‍💻 working on [LibreAV.org](https://libreav.org/), a software update news aggregation and info website
     - 🤔 suggesting [DPF](https://github.com/DISTRHO/DPF) as a plugin framework for developers
     - 💭 remembering the [JACK wiki](https://github.com/jackaudio/jackaudio.github.com/wiki) n [LV2 wiki](https://github.com/lv2/lv2/wiki)
     - ❓ yapping about JACK/LV2 CV, free/open source Linux music apps/plugins, festival work, dancing 
-- ✨ waiting for the authentic post-post online world, for reds to become green and free/open/libre rather than reactionarily disparaging of
+- ✨ waiting for the post-post webnet, for reds to grok and live free/open/libre culture
     - [Fediverse](https://fediverse.party/)
     - [Matrix](https://matrix.org)
     - [BlueSky](https://atproto.com/)
     - [SOLID](https://solidproject.org/)
     - the semantic web version of "Web 3.0"
-- ☁️ dreaming about lefty/radical organisational praxis
-    - [Post-scarcity Anarchism](https://theanarchistlibrary.org/library/murray-bookchin-post-scarcity-anarchism-book), [Murray Bookchin](https://nybooks.com/online/2018/06/15/how-my-fathers-ideas-helped-the-kurds-create-a-new-democracy)
-    - [Consensus](https://www.seedsforchange.org.uk/guides#ez750b-accordion-label) w/ good [facilitation](https://www.seedsforchange.org.uk/facilitation), [Seeds for Change](https://www.seedsforchange.org.uk)
-    - [Radical transparency](https://en.wikipedia.org/wiki/Radical_transparency)/[authenticity](http://www.radicalauthenticity.com/)
+- ☁️ contemplating lefty/radical organisational praxis
+    - I believe the most ethical is something akin to that of [Murray Bookchin](https://nybooks.com/online/2018/06/15/how-my-fathers-ideas-helped-the-kurds-create-a-new-democracy)
+        - [Post-scarcity Anarchism](https://theanarchistlibrary.org/library/murray-bookchin-post-scarcity-anarchism-book)
+        - [Liberatory Technology](https://theanarchistlibrary.org/library/lewis-herber-murray-bookchin-towards-a-liberatory-technology)
+        - [Libertarian Municipalism](https://theanarchistlibrary.org/library/murray-bookchin-libertarian-municipalism-an-overview)
+    - [Consensus](https://www.seedsforchange.org.uk/guides#ez750b-accordion-label) w/ good [facilitation](https://www.seedsforchange.org.uk/facilitation)
+        - [Seeds for Change](https://www.seedsforchange.org.uk)
+        - consensus functions more smoothly if the person filling a role has some experience, therefore it's desirable to rotate roles
+    - [Radical transparency](https://en.wikipedia.org/wiki/Radical_transparency)/[authenticity](http://www.radicalauthenticity.com/), [prefigurative politics](https://en.wikipedia.org/wiki/Prefigurative_politics), 
     - [Christopher Alexander](https://en.wikipedia.org/wiki/Christopher_Alexander) for a pro-social built environment
+    - [Alan Kay](https://www.youtube.com/results?search_query=%22alan+kay%22+computing) for the philosophy of software, organising/communicating, life
 - 😄 also about me
     - pronouns: they/them ([enby](https://lgbtqia.fandom.com/wiki/Non-binary)); no gender for me, ty
     - trying to choose my own conditioning, metaphors and behaviours, body, magick, shit, or at least try discern things
-    - [NVC](https://nvc.neocities.org/nonviolent-communication-a-language-of-life-marshall-b-rosenberg.pdf), radical honesty (heart on sleeve), [early Buddhist texts](https://suttacentral.net/?lang=en), non-dualism, stoicism, ethical hedonism, post-Cartesian, humanism, eco-phenomenology, process, relational, 4/5E, post-post-lol-structuralism, a vauge form of [Bayesianism reasoning](https://www.lesswrong.com/posts/XCwPQzoe9hmQikMiY/bayesianism-for-humans), things n stuff that record and transmit ways for humans to understand and be happy, together or apart
+    - [NVC](https://nvc.neocities.org/nonviolent-communication-a-language-of-life-marshall-b-rosenberg.pdf), radical honesty (heart on sleeve), [early Buddhist texts](https://suttacentral.net/?lang=en), non-dualism, stoicism, ethical hedonism, post-Cartesian, humanism, eco-phenomenology, process/relational, 4/5E leaning, post-post-lol-structuralism, a vague form of [bayesianism reasoning](https://www.lesswrong.com/posts/XCwPQzoe9hmQikMiY/bayesianism-for-humans), things n stuff that record and transmit ways for humans to understand and be happy, together or apart
 - 📫 how to reach me: idk
 - ⚡ possibly get Signal app? progress/transform/process some way?
-- ✊ "seek Murray Bookchin", support Rojava, defend socialism, check out the [divine abodes
-](https://en.wikipedia.org/wiki/Brahmavihara)
+- ✊ "seek Murray Bookchin", support Rojava, defend socialism, check out the [divine abodes](https://en.wikipedia.org/wiki/Brahmavihara)
